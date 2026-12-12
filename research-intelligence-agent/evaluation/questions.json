@@ -1,0 +1,254 @@
+[
+    {
+        "question": "How can transformers be compressed?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_84",
+            "2302.14017v1_85",
+            "2302.14017v1_88",
+            "2302.14017v1_89",
+            "2402.05964v2_1",
+            "2402.05964v2_2",
+            "2402.05964v2_34",
+            "2402.05964v2_4",
+            "2402.05964v2_6",
+            "2402.05964v2_7",
+            "2402.05964v2_8",
+            "2402.05964v2_87",
+            "2402.05964v2_88",
+            "2402.05964v2_9",
+            "2402.05964v2_90"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 22
+    },
+    {
+        "question": "What is knowledge distillation?",
+        "relevant_chunk_ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_31",
+            "2402.05964v2_34",
+            "2402.05964v2_35",
+            "2402.05964v2_40",
+            "2402.05964v2_41",
+            "2402.05964v2_45",
+            "2402.05964v2_46",
+            "2402.05964v2_47"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 19
+    },
+    {
+        "question": "How does quantization reduce model size?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_78",
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_81",
+            "2302.14017v1_85",
+            "2302.14017v1_86",
+            "2402.05964v2_25",
+            "2402.05964v2_28",
+            "2402.05964v2_31"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 18
+    },
+    {
+        "question": "What is structural pruning?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_89",
+            "2302.14017v1_92",
+            "2302.14017v1_94",
+            "2302.14017v1_95",
+            "2402.05964v2_49",
+            "2402.05964v2_5",
+            "2402.05964v2_50",
+            "2402.05964v2_51",
+            "2402.05964v2_53",
+            "2402.05964v2_56",
+            "2402.05964v2_87"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 17
+    },
+    {
+        "question": "What is Huffman coding used for in model compression?",
+        "relevant_chunk_ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_91",
+            "2402.05964v2_92"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 18
+    },
+    {
+        "question": "What are the limitations of transformer architectures?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_151",
+            "2302.14017v1_187",
+            "2302.14017v1_188",
+            "2302.14017v1_3",
+            "2302.14017v1_6",
+            "2302.14017v1_8",
+            "2302.14017v1_9",
+            "2611.19800v1_3"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 20
+    },
+    {
+        "question": "How does retrieval augmented generation work?",
+        "relevant_chunk_ids": [
+            "2502.01113v3_1",
+            "2502.01113v3_8",
+            "2503.16581v1_14",
+            "2503.16581v1_2",
+            "2503.16581v1_29",
+            "2510.22344v1_1",
+            "2510.22344v1_14",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2510.22344v1_8"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 19
+    },
+    {
+        "question": "What problems does RAG attempt to solve?",
+        "relevant_chunk_ids": [
+            "2502.01113v3_24",
+            "2503.16581v1_3",
+            "2510.22344v1_13",
+            "2510.22344v1_14",
+            "2510.22344v1_32",
+            "2510.22344v1_65",
+            "2510.22344v1_66",
+            "2510.22344v1_70",
+            "2510.22344v1_9"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 19
+    },
+    {
+        "question": "How can LLM inference be optimized?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_144",
+            "2302.14017v1_146",
+            "2302.14017v1_149",
+            "2302.14017v1_153",
+            "2302.14017v1_166",
+            "2402.14800v2_1",
+            "2402.14800v2_38",
+            "2402.14800v2_39",
+            "2402.14800v2_4",
+            "2402.14800v2_41",
+            "2510.22344v1_20"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 20
+    },
+    {
+        "question": "How can neural networks be made computationally efficient?",
+        "relevant_chunk_ids": [
+            "2105.04026v2_120",
+            "2302.14017v1_206",
+            "2302.14017v1_208",
+            "2402.05964v2_110",
+            "2402.05964v2_2",
+            "2402.05964v2_89",
+            "2402.14800v2_5",
+            "2403.12562v2_31"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 21
+    },
+    {
+        "question": "What is the role of attention heads?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_14",
+            "2402.05964v2_5",
+            "2402.05964v2_69",
+            "2402.06492v1_22",
+            "2402.06492v1_47",
+            "2402.06492v1_97",
+            "2407.10949v2_104",
+            "2407.10949v2_107",
+            "2407.10949v2_108",
+            "2407.10949v2_75",
+            "2407.10949v2_81"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 19
+    },
+    {
+        "question": "What is the difference between structural and nonstructural pruning?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_89",
+            "2302.14017v1_92",
+            "2402.05964v2_49",
+            "2402.05964v2_50",
+            "2402.05964v2_61",
+            "2402.05964v2_86",
+            "2402.05964v2_87"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 20
+    },
+    {
+        "question": "What are the computational costs of large language models?",
+        "relevant_chunk_ids": [
+            "2309.02144v1_40",
+            "2402.05964v2_2",
+            "2402.05964v2_4",
+            "2402.05964v2_80",
+            "2402.05964v2_90",
+            "2402.05964v2_91",
+            "2403.12562v2_10",
+            "2403.12562v2_2",
+            "2403.12562v2_3",
+            "2503.16581v1_29",
+            "2503.16581v1_43"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 21
+    },
+    {
+        "question": "How does efficient architecture design improve inference?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_105",
+            "2302.14017v1_153",
+            "2302.14017v1_154",
+            "2302.14017v1_194",
+            "2302.14017v1_4",
+            "2302.14017v1_50",
+            "2402.05964v2_5",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2402.14800v2_38",
+            "2611.19800v1_13"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 19
+    },
+    {
+        "question": "What are the challenges of deploying transformer models?",
+        "relevant_chunk_ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_176",
+            "2302.14017v1_177",
+            "2302.14017v1_187",
+            "2302.14017v1_188",
+            "2302.14017v1_3",
+            "2302.14017v1_7",
+            "2302.14017v1_8",
+            "2402.05964v2_4",
+            "2402.05964v2_7",
+            "2402.14800v2_39",
+            "2402.14800v2_5",
+            "2611.19800v1_3"
+        ],
+        "labelling_method": "llm_as_judge",
+        "candidate_count": 21
+    }
+]
