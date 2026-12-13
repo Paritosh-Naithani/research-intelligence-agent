@@ -1,0 +1,119 @@
+{
+    "total_nodes": 2125,
+    "total_relationships": 2418,
+    "node_labels": [
+        {
+            "label": "Chunk",
+            "count": 1765
+        },
+        {
+            "label": "Entity",
+            "count": 231
+        },
+        {
+            "label": "Author",
+            "count": 102
+        },
+        {
+            "label": "Method",
+            "count": 88
+        },
+        {
+            "label": "Model",
+            "count": 72
+        },
+        {
+            "label": "Topic",
+            "count": 44
+        },
+        {
+            "label": "Dataset",
+            "count": 27
+        },
+        {
+            "label": "Paper",
+            "count": 20
+        },
+        {
+            "label": "Category",
+            "count": 7
+        }
+    ],
+    "relationship_types": [
+        {
+            "relationship": "HAS_CHUNK",
+            "count": 1765
+        },
+        {
+            "relationship": "MENTIONS",
+            "count": 249
+        },
+        {
+            "relationship": "AUTHORED_BY",
+            "count": 102
+        },
+        {
+            "relationship": "DISCUSSES_METHOD",
+            "count": 75
+        },
+        {
+            "relationship": "DISCUSSES_MODEL",
+            "count": 56
+        },
+        {
+            "relationship": "BELONGS_TO",
+            "count": 53
+        },
+        {
+            "relationship": "DISCUSSES_TOPIC",
+            "count": 45
+        },
+        {
+            "relationship": "EVALUATES_MODEL",
+            "count": 21
+        },
+        {
+            "relationship": "USES_DATASET",
+            "count": 16
+        },
+        {
+            "relationship": "DISCUSSES_DATASET",
+            "count": 11
+        },
+        {
+            "relationship": "PROPOSES_METHOD",
+            "count": 10
+        },
+        {
+            "relationship": "USES_METHOD",
+            "count": 10
+        },
+        {
+            "relationship": "USES_MODEL",
+            "count": 5
+        }
+    ],
+    "scientific_entities": [
+        {
+            "type": "Method",
+            "count": 88
+        },
+        {
+            "type": "Model",
+            "count": 72
+        },
+        {
+            "type": "Topic",
+            "count": 44
+        },
+        {
+            "type": "Dataset",
+            "count": 27
+        }
+    ],
+    "provenance": {
+        "extracted_relationships": 249,
+        "relationships_with_source": 249,
+        "relationships_with_quote": 249
+    }
+}

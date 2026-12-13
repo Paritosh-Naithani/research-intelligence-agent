@@ -1,0 +1,364 @@
+{
+    "mode": "llm",
+    "questions": 40,
+    "correct": 36,
+    "accuracy": 0.9,
+    "mean_latency": 1.1811668124937569,
+    "per_route_accuracy": {
+        "hybrid": 1,
+        "graph": 1,
+        "graphrag": 0.6,
+        "external": 1
+    },
+    "confusion_matrix": {
+        "hybrid": {
+            "hybrid": 10,
+            "graph": 0,
+            "graphrag": 0,
+            "external": 0
+        },
+        "graph": {
+            "hybrid": 0,
+            "graph": 10,
+            "graphrag": 0,
+            "external": 0
+        },
+        "graphrag": {
+            "hybrid": 4,
+            "graph": 0,
+            "graphrag": 6,
+            "external": 0
+        },
+        "external": {
+            "hybrid": 0,
+            "graph": 0,
+            "graphrag": 0,
+            "external": 10
+        }
+    },
+    "reported_router_counts": {
+        "llm": 40
+    },
+    "details": [
+        {
+            "question": "What is quantization?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.6449099999736063,
+            "router": "llm"
+        },
+        {
+            "question": "Explain knowledge distillation.",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.2311817000154406,
+            "router": "llm"
+        },
+        {
+            "question": "How does pruning reduce model size?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.2937457999796607,
+            "router": "llm"
+        },
+        {
+            "question": "What is the purpose of attention mechanisms?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.5430307000060566,
+            "router": "llm"
+        },
+        {
+            "question": "Explain retrieval augmented generation.",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.4229177000233904,
+            "router": "llm"
+        },
+        {
+            "question": "How do transformer models process sequences?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.2915720999590121,
+            "router": "llm"
+        },
+        {
+            "question": "What are the limitations of low-bit quantization?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.1811160999932326,
+            "router": "llm"
+        },
+        {
+            "question": "Describe the role of embeddings in semantic search.",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.0968598000472412,
+            "router": "llm"
+        },
+        {
+            "question": "Why does model compression improve efficiency?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.0312798999948427,
+            "router": "llm"
+        },
+        {
+            "question": "How does a cross encoder rank documents?",
+            "expected": "hybrid",
+            "predicted": "hybrid",
+            "correct": true,
+            "latency": 1.1059334999881685,
+            "router": "llm"
+        },
+        {
+            "question": "Which papers discuss knowledge distillation?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.2189668999635614,
+            "router": "llm"
+        },
+        {
+            "question": "Which authors discuss quantization?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 0.9066649999585934,
+            "router": "llm"
+        },
+        {
+            "question": "Which papers use pruning?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.4365872999769635,
+            "router": "llm"
+        },
+        {
+            "question": "Which researchers study transformer compression?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.0169239999959245,
+            "router": "llm"
+        },
+        {
+            "question": "Which papers share a common method?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.0448344000033103,
+            "router": "llm"
+        },
+        {
+            "question": "Who proposed knowledge distillation?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 0.9886917999829166,
+            "router": "llm"
+        },
+        {
+            "question": "How many papers discuss quantization?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.221736699983012,
+            "router": "llm"
+        },
+        {
+            "question": "List the papers associated with pruning.",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.2826337000005879,
+            "router": "llm"
+        },
+        {
+            "question": "Identify researchers working on transformer compression.",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.1767596999998204,
+            "router": "llm"
+        },
+        {
+            "question": "Which publications discuss BERT?",
+            "expected": "graph",
+            "predicted": "graph",
+            "correct": true,
+            "latency": 1.1083771000267006,
+            "router": "llm"
+        },
+        {
+            "question": "Compare pruning and knowledge distillation.",
+            "expected": "graphrag",
+            "predicted": "graphrag",
+            "correct": true,
+            "latency": 1.3561491000000387,
+            "router": "llm"
+        },
+        {
+            "question": "What is the relationship between pruning and quantization?",
+            "expected": "graphrag",
+            "predicted": "hybrid",
+            "correct": false,
+            "latency": 1.0808341999654658,
+            "router": "llm"
+        },
+        {
+            "question": "Synthesize findings across papers on model compression.",
+            "expected": "graphrag",
+            "predicted": "graphrag",
+            "correct": true,
+            "latency": 1.034478500019759,
+            "router": "llm"
+        },
+        {
+            "question": "Contrast dense and sparse retrieval.",
+            "expected": "graphrag",
+            "predicted": "hybrid",
+            "correct": false,
+            "latency": 1.1069298000074923,
+            "router": "llm"
+        },
+        {
+            "question": "Combine findings about transformer compression.",
+            "expected": "graphrag",
+            "predicted": "graphrag",
+            "correct": true,
+            "latency": 1.3239230999606661,
+            "router": "llm"
+        },
+        {
+            "question": "Explain the connections between compression techniques.",
+            "expected": "graphrag",
+            "predicted": "hybrid",
+            "correct": false,
+            "latency": 1.0169949000119232,
+            "router": "llm"
+        },
+        {
+            "question": "Compare knowledge distillation approaches across papers.",
+            "expected": "graphrag",
+            "predicted": "graphrag",
+            "correct": true,
+            "latency": 1.031068999960553,
+            "router": "llm"
+        },
+        {
+            "question": "Integrate the evidence on model efficiency.",
+            "expected": "graphrag",
+            "predicted": "graphrag",
+            "correct": true,
+            "latency": 1.2074982000049204,
+            "router": "llm"
+        },
+        {
+            "question": "How do different studies approach quantization?",
+            "expected": "graphrag",
+            "predicted": "graphrag",
+            "correct": true,
+            "latency": 1.4672212000004947,
+            "router": "llm"
+        },
+        {
+            "question": "Summarize similarities and differences between compression methods.",
+            "expected": "graphrag",
+            "predicted": "hybrid",
+            "correct": false,
+            "latency": 1.0822316999547184,
+            "router": "llm"
+        },
+        {
+            "question": "Find the latest papers about retrieval augmented generation.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.0150359999970533,
+            "router": "llm"
+        },
+        {
+            "question": "Find recent papers about transformer compression.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.1677558000083081,
+            "router": "llm"
+        },
+        {
+            "question": "Search arxiv for knowledge distillation.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.2768150999909267,
+            "router": "llm"
+        },
+        {
+            "question": "Find new research about language models.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.197096399962902,
+            "router": "llm"
+        },
+        {
+            "question": "Search the web for papers on agentic RAG.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 0.9402634999714792,
+            "router": "llm"
+        },
+        {
+            "question": "Find papers outside our corpus.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 0.8401433000108227,
+            "router": "llm"
+        },
+        {
+            "question": "Show me the latest research in quantization.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.0909513999940827,
+            "router": "llm"
+        },
+        {
+            "question": "Find publications from this year about graph neural networks.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.6246227999799885,
+            "router": "llm"
+        },
+        {
+            "question": "Discover newly published work on language models.",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.0222514000488445,
+            "router": "llm"
+        },
+        {
+            "question": "What research has been published in the last month on RAG?",
+            "expected": "external",
+            "predicted": "external",
+            "correct": true,
+            "latency": 1.1196832000277936,
+            "router": "llm"
+        }
+    ]
+}

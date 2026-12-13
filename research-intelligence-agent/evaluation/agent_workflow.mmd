@@ -1,0 +1,34 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	route_query(route_query)
+	hybrid(hybrid)
+	graph(graph)
+	graphrag(graphrag)
+	external(external)
+	check_evidence(check_evidence)
+	generate(generate)
+	no_evidence(no_evidence)
+	verify_citations(verify_citations)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> route_query;
+	check_evidence -.-> generate;
+	check_evidence -.-> no_evidence;
+	external --> check_evidence;
+	generate --> verify_citations;
+	graph --> check_evidence;
+	graphrag --> check_evidence;
+	hybrid --> check_evidence;
+	route_query -.-> external;
+	route_query -.-> graph;
+	route_query -.-> graphrag;
+	route_query -.-> hybrid;
+	no_evidence --> __end__;
+	verify_citations --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
