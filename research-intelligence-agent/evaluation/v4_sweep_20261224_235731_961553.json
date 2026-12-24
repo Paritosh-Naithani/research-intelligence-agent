@@ -1,0 +1,5700 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "questions": 15,
+  "rounds": 5,
+  "seed": 42,
+  "runs": [
+    {
+      "candidates": 20,
+      "batch": 16,
+      "mean_ms": 168.23456799301007,
+      "p50_ms": 167.06170001998544,
+      "p95_ms": 217.08490001037717,
+      "precision": 0.7866666666666666,
+      "recall": 0.43568912568912566,
+      "mrr": 0.9666666666666667,
+      "ndcg": 0.8353089811476028,
+      "rows": [
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 136.7347000632435,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 86.13359997980297,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 103.62120007630438,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 125.88759989012033,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 128.69100004900247,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 96.18150000460446,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 102.19639993738383,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 92.81970001757145,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 92.99130004364997,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 183.04330005776137,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 194.81829996220767,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 145.46230004634708,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 142.10409997031093,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 175.18459993880242,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 172.06610005814582,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 210.87309997528791,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 177.8694000095129,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 201.59929990768433,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 148.81349995266646,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 194.13419999182224,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 211.85950003564358,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 198.82619997952133,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 196.76780002191663,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 205.65080002415925,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 158.2842000061646,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 150.15999996103346,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 182.44340003002435,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 146.16559993010014,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 144.9722999241203,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 156.12269996199757,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 167.36990003846586,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 176.39539996162057,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 196.65909989271313,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 167.44959994684905,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 156.27149993088096,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 222.17319998890162,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 184.11040003411472,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 207.52190006896853,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 187.94440000783652,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 136.13020000047982,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 206.99470001272857,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 150.287099997513,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 145.25249996222556,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 149.7533000074327,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 161.3186999456957,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 152.47900004033,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 196.871199994348,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 159.4566999701783,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 189.056699979119,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 151.0904999449849,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 152.40399993490428,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 146.70100004877895,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 195.94860007055104,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 175.364000024274,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 133.01600003615022,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 135.8892999123782,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 217.08490001037717,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 211.7298999801278,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 244.44629997015,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 196.0937000112608,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 167.06170001998544,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 248.9898999920115,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 161.6043000249192,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 212.199000059627,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 151.32240008097142,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 178.65299992263317,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 203.57439992949367,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 209.01099999900907,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 211.496299947612,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 143.5586999868974,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 132.70770001690835,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 193.9745000563562,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 156.42200002912432,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 164.75739993620664,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 146.51889994274825,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    },
+    {
+      "candidates": 20,
+      "batch": 32,
+      "mean_ms": 177.41709333689263,
+      "p50_ms": 176.8373999511823,
+      "p95_ms": 232.23039996810257,
+      "precision": 0.7866666666666666,
+      "recall": 0.43568912568912566,
+      "mrr": 0.9666666666666667,
+      "ndcg": 0.8353089811476028,
+      "rows": [
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 116.69589998200536,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 113.8434000313282,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 92.99060003831983,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 94.0602000337094,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 134.26820002496243,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 115.27539999224246,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 111.88440001569688,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 200.7216999772936,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 151.2014000909403,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 211.5660000126809,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 146.18730009533465,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 179.06780005432665,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 148.46709999255836,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 212.2967999894172,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 214.64270004071295,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 244.1808000439778,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 164.63460004888475,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 236.17699998430908,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 187.49820010270923,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 149.2158001055941,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 218.49199989810586,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 141.50989998597652,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 182.51760001294315,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 193.00680002197623,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 149.55400000326335,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 250.92140003107488,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 181.71529995743185,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 217.18609996605664,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 154.75480002351105,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 146.73419995233417,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 150.86860000155866,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 177.09040001500398,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 214.6891999291256,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 194.6118000196293,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 232.23039996810257,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 164.03969994280487,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 149.193299934268,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 228.09450002387166,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 151.1205000570044,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 188.06459999177605,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 224.33939995244145,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 157.52380003686994,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 220.89240001514554,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 180.58120005298406,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 144.49850004166365,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 190.58359996415675,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 216.94439998827875,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 220.72409989777952,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 152.74779999163002,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 219.89399997983128,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 173.59200003556907,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 155.4861000040546,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 174.5803999947384,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 178.95850003696978,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 138.72229994740337,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 217.9787999484688,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 222.40890003740788,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 150.14499996323138,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 152.07220008596778,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 145.6824999768287,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_9",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2"
+          ],
+          "ms": 176.8373999511823,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 224.89740001037717,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_188",
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3"
+          ],
+          "ms": 139.90549999289215,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 152.3520000046119,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2407.10949v2_81",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47"
+          ],
+          "ms": 152.671700110659,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 174.81610004324466,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "1705.03921v1_6",
+            "2402.05964v2_2",
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120"
+          ],
+          "ms": 185.49239996355027,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.34519134224686937
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2402.05964v2_87",
+            "2302.14017v1_89"
+          ],
+          "ms": 146.36180002707988,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_175",
+            "2302.14017v1_188",
+            "2302.14017v1_151"
+          ],
+          "ms": 176.64029996376485,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.830419897363192
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 182.09520005621016,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2302.14017v1_189",
+            "2402.05964v2_89",
+            "2302.14017v1_242"
+          ],
+          "ms": 172.46239993255585,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 223.59139996115118,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_86",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81"
+          ],
+          "ms": 215.34949995111674,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 222.31699991971254,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_34"
+          ],
+          "ms": 210.86560003459454,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        }
+      ]
+    },
+    {
+      "candidates": 15,
+      "batch": 16,
+      "mean_ms": 140.26732799597085,
+      "p50_ms": 139.05980007257313,
+      "p95_ms": 180.09170005097985,
+      "precision": 0.8133333333333334,
+      "recall": 0.45008306508306506,
+      "mrr": 0.9555555555555556,
+      "ndcg": 0.851998839886148,
+      "rows": [
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40"
+          ],
+          "ms": 89.32740008458495,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 104.69770000781864,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2302.14017v1_14"
+          ],
+          "ms": 76.26619993243366,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2",
+            "2402.05964v2_90"
+          ],
+          "ms": 77.13879994116724,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 102.20929991919547,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 134.65309992898256,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 167.33470000326633,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120",
+            "2302.14017v1_206",
+            "2402.14800v2_5"
+          ],
+          "ms": 139.05980007257313,
+          "precision": 0.6,
+          "recall": 0.375,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.4468535299918563
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_8",
+            "2302.14017v1_9",
+            "2611.19800v1_4"
+          ],
+          "ms": 114.99919998459518,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 134.22030000947416,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 167.18250000849366,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3",
+            "2402.05964v2_7"
+          ],
+          "ms": 120.54699996951967,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 166.42249992582947,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2302.14017v1_242",
+            "2402.14800v2_38"
+          ],
+          "ms": 140.89949999470264,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_49"
+          ],
+          "ms": 106.3655000180006,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 171.1450000293553,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 119.34890004340559,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 164.91309995763004,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 163.0054999841377,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120",
+            "2302.14017v1_206",
+            "2402.14800v2_5"
+          ],
+          "ms": 139.8736999835819,
+          "precision": 0.6,
+          "recall": 0.375,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.4468535299918563
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 135.5077000334859,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2302.14017v1_242",
+            "2402.14800v2_38"
+          ],
+          "ms": 135.2865999797359,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 134.03429999016225,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40"
+          ],
+          "ms": 138.37159995455295,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_8",
+            "2302.14017v1_9",
+            "2611.19800v1_4"
+          ],
+          "ms": 120.38599990773946,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3",
+            "2402.05964v2_7"
+          ],
+          "ms": 112.10000002756715,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 179.3660999974236,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_49"
+          ],
+          "ms": 112.9199001006782,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2",
+            "2402.05964v2_90"
+          ],
+          "ms": 143.1126999668777,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2302.14017v1_14"
+          ],
+          "ms": 143.4226999990642,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2",
+            "2402.05964v2_90"
+          ],
+          "ms": 122.48380004893988,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 135.96500002313405,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 163.32819999661297,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2302.14017v1_14"
+          ],
+          "ms": 115.43889995664358,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 143.5389999533072,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120",
+            "2302.14017v1_206",
+            "2402.14800v2_5"
+          ],
+          "ms": 142.20630005002022,
+          "precision": 0.6,
+          "recall": 0.375,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.4468535299918563
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 166.43569990992546,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_49"
+          ],
+          "ms": 121.88109999988228,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2302.14017v1_242",
+            "2402.14800v2_38"
+          ],
+          "ms": 140.97609999589622,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_8",
+            "2302.14017v1_9",
+            "2611.19800v1_4"
+          ],
+          "ms": 116.42580002080649,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 175.12979998718947,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 180.09170005097985,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40"
+          ],
+          "ms": 144.80909996200353,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3",
+            "2402.05964v2_7"
+          ],
+          "ms": 115.11100002098829,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 120.38470001425594,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3",
+            "2402.05964v2_7"
+          ],
+          "ms": 121.4268000330776,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2302.14017v1_14"
+          ],
+          "ms": 115.61070010066032,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2302.14017v1_242",
+            "2402.14800v2_38"
+          ],
+          "ms": 136.50689995847642,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_49"
+          ],
+          "ms": 119.64549997355789,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2",
+            "2402.05964v2_90"
+          ],
+          "ms": 126.35819998104125,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 175.1501999096945,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40"
+          ],
+          "ms": 144.74940008949488,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 149.77150002960116,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 170.31379998661578,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120",
+            "2302.14017v1_206",
+            "2402.14800v2_5"
+          ],
+          "ms": 139.9972999934107,
+          "precision": 0.6,
+          "recall": 0.375,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.4468535299918563
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 126.66619999799877,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 188.2708000484854,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_8",
+            "2302.14017v1_9",
+            "2611.19800v1_4"
+          ],
+          "ms": 118.23400005232543,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 174.52929995488375,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 165.7679999480024,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 206.80579997133464,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 193.19429993629456,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2402.14800v2_4",
+            "2402.14800v2_41"
+          ],
+          "ms": 161.07339994050562,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_1",
+            "2402.05964v2_88"
+          ],
+          "ms": 149.68360005877912,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2302.14017v1_242",
+            "2402.14800v2_38"
+          ],
+          "ms": 173.05459990166128,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_49"
+          ],
+          "ms": 110.11960008181632,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_91",
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40"
+          ],
+          "ms": 171.3535999879241,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2105.04026v2_235",
+            "2105.04026v2_120",
+            "2302.14017v1_206",
+            "2402.14800v2_5"
+          ],
+          "ms": 154.7032999806106,
+          "precision": 0.6,
+          "recall": 0.375,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.4468535299918563
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_2",
+            "2402.05964v2_90"
+          ],
+          "ms": 121.38909997884184,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "2302.14017v1_3",
+            "2402.05964v2_7"
+          ],
+          "ms": 125.1118000363931,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2302.14017v1_14"
+          ],
+          "ms": 133.44220002181828,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_3",
+            "2510.22344v1_71",
+            "2502.01113v3_1",
+            "2503.16581v1_47"
+          ],
+          "ms": 179.15059998631477,
+          "precision": 0.8,
+          "recall": 0.4,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_47",
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40"
+          ],
+          "ms": 145.27029998134822,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_3",
+            "2302.14017v1_10",
+            "2302.14017v1_8",
+            "2302.14017v1_9",
+            "2611.19800v1_4"
+          ],
+          "ms": 121.83660001028329,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2503.16581v1_3",
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48"
+          ],
+          "ms": 142.53870001994073,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        }
+      ]
+    },
+    {
+      "candidates": 10,
+      "batch": 16,
+      "mean_ms": 95.60151467099786,
+      "p50_ms": 92.40730002056807,
+      "p95_ms": 125.52329991012812,
+      "precision": 0.7333333333333334,
+      "recall": 0.40907943907943906,
+      "mrr": 0.9666666666666667,
+      "ndcg": 0.7934092540425914,
+      "rows": [
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_53"
+          ],
+          "ms": 57.99180001486093,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40",
+            "2402.05964v2_39"
+          ],
+          "ms": 67.46110005769879,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2510.22344v1_20",
+            "2502.00306v2_22"
+          ],
+          "ms": 66.14429992623627,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2309.02144v1_41"
+          ],
+          "ms": 80.06439998280257,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_88",
+            "2402.05964v2_8"
+          ],
+          "ms": 59.78819995652884,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 59.38310001511127,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2502.01113v3_1",
+            "2503.16581v1_47",
+            "2510.22344v1_1",
+            "2502.01113v3_43"
+          ],
+          "ms": 90.26530000846833,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2302.14017v1_206",
+            "2402.14800v2_5",
+            "2105.04026v2_83",
+            "2105.04026v2_80"
+          ],
+          "ms": 90.38039995357394,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.38356636737133565
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2402.05964v2_69"
+          ],
+          "ms": 85.36869997624308,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48",
+            "2502.01113v3_24"
+          ],
+          "ms": 98.24790002312511,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.639945385422766
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2402.14800v2_38",
+            "2402.05964v2_5"
+          ],
+          "ms": 73.28650006093085,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "1711.00146v1_4",
+            "2302.14017v1_177"
+          ],
+          "ms": 80.06579999346286,
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 117.05120000988245,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2302.14017v1_187",
+            "2407.01505v1_54"
+          ],
+          "ms": 82.92219997383654,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_88"
+          ],
+          "ms": 83.34870007820427,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_53"
+          ],
+          "ms": 89.44609994068742,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2502.01113v3_1",
+            "2503.16581v1_47",
+            "2510.22344v1_1",
+            "2502.01113v3_43"
+          ],
+          "ms": 121.41129991505295,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48",
+            "2502.01113v3_24"
+          ],
+          "ms": 96.61810006946325,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.639945385422766
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 86.42319997306913,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_88",
+            "2402.05964v2_8"
+          ],
+          "ms": 92.40730002056807,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2510.22344v1_20",
+            "2502.00306v2_22"
+          ],
+          "ms": 102.58439998142421,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40",
+            "2402.05964v2_39"
+          ],
+          "ms": 100.51479993853718,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2309.02144v1_41"
+          ],
+          "ms": 129.8247000668198,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 118.95580007694662,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_88"
+          ],
+          "ms": 94.60840001702309,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2402.05964v2_69"
+          ],
+          "ms": 99.87470007035881,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2302.14017v1_187",
+            "2407.01505v1_54"
+          ],
+          "ms": 89.75649997591972,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "1711.00146v1_4",
+            "2302.14017v1_177"
+          ],
+          "ms": 83.31209991592914,
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2302.14017v1_206",
+            "2402.14800v2_5",
+            "2105.04026v2_83",
+            "2105.04026v2_80"
+          ],
+          "ms": 109.43960002623498,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.38356636737133565
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2402.14800v2_38",
+            "2402.05964v2_5"
+          ],
+          "ms": 71.90039998386055,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "1711.00146v1_4",
+            "2302.14017v1_177"
+          ],
+          "ms": 87.84399996511638,
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2302.14017v1_187",
+            "2407.01505v1_54"
+          ],
+          "ms": 85.48980008345097,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2510.22344v1_20",
+            "2502.00306v2_22"
+          ],
+          "ms": 98.38430001400411,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_53"
+          ],
+          "ms": 78.97909998428077,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40",
+            "2402.05964v2_39"
+          ],
+          "ms": 111.94329999852926,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2402.05964v2_69"
+          ],
+          "ms": 92.15919999405742,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_88"
+          ],
+          "ms": 87.25619991309941,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2309.02144v1_41"
+          ],
+          "ms": 123.45380010083318,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2302.14017v1_206",
+            "2402.14800v2_5",
+            "2105.04026v2_83",
+            "2105.04026v2_80"
+          ],
+          "ms": 106.02850001305342,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.38356636737133565
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_88",
+            "2402.05964v2_8"
+          ],
+          "ms": 89.89830000791699,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2402.14800v2_38",
+            "2402.05964v2_5"
+          ],
+          "ms": 72.23030005116016,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48",
+            "2502.01113v3_24"
+          ],
+          "ms": 99.45500001776963,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.639945385422766
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 118.88279998674989,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2502.01113v3_1",
+            "2503.16581v1_47",
+            "2510.22344v1_1",
+            "2502.01113v3_43"
+          ],
+          "ms": 118.89169993810356,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 89.4417999079451,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48",
+            "2502.01113v3_24"
+          ],
+          "ms": 156.33830009028316,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.639945385422766
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2309.02144v1_41"
+          ],
+          "ms": 125.76770002488047,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_53"
+          ],
+          "ms": 77.29230006225407,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_88",
+            "2402.05964v2_8"
+          ],
+          "ms": 90.16330004669726,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 117.7255999064073,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2502.01113v3_1",
+            "2503.16581v1_47",
+            "2510.22344v1_1",
+            "2502.01113v3_43"
+          ],
+          "ms": 125.52329991012812,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "1711.00146v1_4",
+            "2302.14017v1_177"
+          ],
+          "ms": 84.25229997374117,
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2302.14017v1_187",
+            "2407.01505v1_54"
+          ],
+          "ms": 95.00570001546293,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2302.14017v1_206",
+            "2402.14800v2_5",
+            "2105.04026v2_83",
+            "2105.04026v2_80"
+          ],
+          "ms": 100.39030003827065,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.38356636737133565
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2510.22344v1_20",
+            "2502.00306v2_22"
+          ],
+          "ms": 98.70490001048893,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_88"
+          ],
+          "ms": 78.21700000204146,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 86.43120003398508,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2402.05964v2_69"
+          ],
+          "ms": 84.84829997178167,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2402.14800v2_38",
+            "2402.05964v2_5"
+          ],
+          "ms": 72.29150005150586,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40",
+            "2402.05964v2_39"
+          ],
+          "ms": 117.69420001655817,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_88",
+            "2402.05964v2_8"
+          ],
+          "ms": 103.91509998589754,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_10",
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2302.14017v1_187",
+            "2407.01505v1_54"
+          ],
+          "ms": 105.50269996747375,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_92",
+            "2302.14017v1_89"
+          ],
+          "ms": 109.24470005556941,
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2407.10949v2_75",
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2402.06492v1_47",
+            "2402.05964v2_69"
+          ],
+          "ms": 104.24789995886385,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.7860137352654724
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_56",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_53"
+          ],
+          "ms": 77.74760003667325,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_176",
+            "2302.14017v1_187",
+            "2302.14017v1_10",
+            "1711.00146v1_4",
+            "2302.14017v1_177"
+          ],
+          "ms": 80.88929997757077,
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_40",
+            "2402.05964v2_39"
+          ],
+          "ms": 117.49319999944419,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_15",
+            "2302.14017v1_206",
+            "2402.14800v2_5",
+            "2105.04026v2_83",
+            "2105.04026v2_80"
+          ],
+          "ms": 102.05560002941638,
+          "precision": 0.4,
+          "recall": 0.25,
+          "mrr": 0.5,
+          "ndcg": 0.38356636737133565
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_85",
+            "2302.14017v1_81",
+            "2402.05964v2_28"
+          ],
+          "ms": 119.54330001026392,
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2503.16581v1_29",
+            "2402.05964v2_2",
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2309.02144v1_41"
+          ],
+          "ms": 124.30850008968264,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2502.01113v3_1",
+            "2503.16581v1_47",
+            "2510.22344v1_1",
+            "2502.01113v3_43"
+          ],
+          "ms": 119.91670005954802,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2407.01505v1_45",
+            "2510.22344v1_20",
+            "2502.00306v2_22"
+          ],
+          "ms": 97.88060002028942,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2510.22344v1_32",
+            "2502.00306v2_57",
+            "2510.22344v1_65",
+            "2502.00306v2_48",
+            "2502.01113v3_24"
+          ],
+          "ms": 100.6937000202015,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.639945385422766
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_88"
+          ],
+          "ms": 79.18450003489852,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.05964v2_89",
+            "2402.14800v2_38",
+            "2402.05964v2_5"
+          ],
+          "ms": 77.65919994562864,
+          "precision": 1.0,
+          "recall": 0.45454545454545453,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    },
+    {
+      "candidates": 5,
+      "batch": 16,
+      "mean_ms": 60.077578659790255,
+      "p50_ms": 58.309299987740815,
+      "p95_ms": 80.24450007360429,
+      "precision": 0.5466666666666666,
+      "recall": 0.31227901727901725,
+      "mrr": 0.8555555555555555,
+      "ndcg": 0.6179894603786562,
+      "rows": [
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.14800v2_17"
+          ],
+          "ms": 37.87730005569756,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "mrr": 1.0,
+          "ndcg": 0.6548086577531307
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2502.00306v2_57",
+            "2502.00306v2_48",
+            "2502.00306v2_61",
+            "2105.04026v2_223",
+            "1705.03921v1_1"
+          ],
+          "ms": 40.625100024044514,
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2407.01505v1_54",
+            "2611.19800v1_3",
+            "2502.01113v3_96"
+          ],
+          "ms": 37.14169992599636,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_80",
+            "2402.06492v1_53",
+            "2403.12562v2_31",
+            "2105.04026v2_17",
+            "2502.01113v3_95"
+          ],
+          "ms": 38.83659990970045,
+          "precision": 0.2,
+          "recall": 0.125,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.16958010263680806
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_60",
+            "2302.14017v1_92"
+          ],
+          "ms": 32.964800018817186,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2407.01505v1_26",
+            "2402.05964v2_90",
+            "2611.19800v1_51"
+          ],
+          "ms": 48.18150005303323,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_8",
+            "2402.05964v2_6"
+          ],
+          "ms": 49.20979996677488,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_5",
+            "2402.05964v2_107"
+          ],
+          "ms": 59.06680005136877,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.5531464700081437
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.14800v2_38",
+            "2402.05964v2_5",
+            "2510.22344v1_20"
+          ],
+          "ms": 45.77399999834597,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_1",
+            "2502.01113v3_43",
+            "2510.22344v1_77",
+            "2510.22344v1_8"
+          ],
+          "ms": 63.90399998053908,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6843515475204855
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2502.00306v2_22",
+            "2302.14017v1_149",
+            "2402.14800v2_1"
+          ],
+          "ms": 62.41389992646873,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_10",
+            "2407.01505v1_42",
+            "2611.19800v1_4",
+            "1711.00146v1_1",
+            "2611.19800v1_3"
+          ],
+          "ms": 60.08530000690371,
+          "precision": 0.4,
+          "recall": 0.15384615384615385,
+          "mrr": 1.0,
+          "ndcg": 0.4703652827859579
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_84"
+          ],
+          "ms": 56.62719998508692,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2407.10949v2_31",
+            "2407.10949v2_108",
+            "2402.06492v1_51"
+          ],
+          "ms": 48.102499917149544,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 0.5,
+          "ndcg": 0.36005461457723403
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_81",
+            "2402.05964v2_103",
+            "2402.05964v2_25"
+          ],
+          "ms": 74.3879999499768,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2502.00306v2_22",
+            "2302.14017v1_149",
+            "2402.14800v2_1"
+          ],
+          "ms": 73.27860000077635,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_60",
+            "2302.14017v1_92"
+          ],
+          "ms": 49.40249992068857,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2407.01505v1_26",
+            "2402.05964v2_90",
+            "2611.19800v1_51"
+          ],
+          "ms": 71.98449992574751,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_10",
+            "2407.01505v1_42",
+            "2611.19800v1_4",
+            "1711.00146v1_1",
+            "2611.19800v1_3"
+          ],
+          "ms": 51.43200000748038,
+          "precision": 0.4,
+          "recall": 0.15384615384615385,
+          "mrr": 1.0,
+          "ndcg": 0.4703652827859579
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_8",
+            "2402.05964v2_6"
+          ],
+          "ms": 56.36319995392114,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2502.00306v2_57",
+            "2502.00306v2_48",
+            "2502.00306v2_61",
+            "2105.04026v2_223",
+            "1705.03921v1_1"
+          ],
+          "ms": 62.045499915257096,
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2407.01505v1_54",
+            "2611.19800v1_3",
+            "2502.01113v3_96"
+          ],
+          "ms": 56.76780000794679,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.14800v2_38",
+            "2402.05964v2_5",
+            "2510.22344v1_20"
+          ],
+          "ms": 56.5324000781402,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2407.10949v2_31",
+            "2407.10949v2_108",
+            "2402.06492v1_51"
+          ],
+          "ms": 55.4343000985682,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 0.5,
+          "ndcg": 0.36005461457723403
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_84"
+          ],
+          "ms": 54.43000001832843,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_81",
+            "2402.05964v2_103",
+            "2402.05964v2_25"
+          ],
+          "ms": 79.94990004226565,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_80",
+            "2402.06492v1_53",
+            "2403.12562v2_31",
+            "2105.04026v2_17",
+            "2502.01113v3_95"
+          ],
+          "ms": 61.49390002246946,
+          "precision": 0.2,
+          "recall": 0.125,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.16958010263680806
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.14800v2_17"
+          ],
+          "ms": 51.69319990091026,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "mrr": 1.0,
+          "ndcg": 0.6548086577531307
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_5",
+            "2402.05964v2_107"
+          ],
+          "ms": 66.0382000496611,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.5531464700081437
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_1",
+            "2502.01113v3_43",
+            "2510.22344v1_77",
+            "2510.22344v1_8"
+          ],
+          "ms": 71.79359998553991,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6843515475204855
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_81",
+            "2402.05964v2_103",
+            "2402.05964v2_25"
+          ],
+          "ms": 83.83030002005398,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2407.10949v2_31",
+            "2407.10949v2_108",
+            "2402.06492v1_51"
+          ],
+          "ms": 67.42699991445988,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 0.5,
+          "ndcg": 0.36005461457723403
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_5",
+            "2402.05964v2_107"
+          ],
+          "ms": 72.10309989750385,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.5531464700081437
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.14800v2_38",
+            "2402.05964v2_5",
+            "2510.22344v1_20"
+          ],
+          "ms": 56.780199985951185,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_8",
+            "2402.05964v2_6"
+          ],
+          "ms": 54.71400008536875,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2407.01505v1_54",
+            "2611.19800v1_3",
+            "2502.01113v3_96"
+          ],
+          "ms": 60.94260001555085,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2502.00306v2_57",
+            "2502.00306v2_48",
+            "2502.00306v2_61",
+            "2105.04026v2_223",
+            "1705.03921v1_1"
+          ],
+          "ms": 61.60550005733967,
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.14800v2_17"
+          ],
+          "ms": 58.31400002352893,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "mrr": 1.0,
+          "ndcg": 0.6548086577531307
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_84"
+          ],
+          "ms": 51.22509994544089,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2502.00306v2_22",
+            "2302.14017v1_149",
+            "2402.14800v2_1"
+          ],
+          "ms": 69.65770001988858,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_10",
+            "2407.01505v1_42",
+            "2611.19800v1_4",
+            "1711.00146v1_1",
+            "2611.19800v1_3"
+          ],
+          "ms": 58.147900039330125,
+          "precision": 0.4,
+          "recall": 0.15384615384615385,
+          "mrr": 1.0,
+          "ndcg": 0.4703652827859579
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_80",
+            "2402.06492v1_53",
+            "2403.12562v2_31",
+            "2105.04026v2_17",
+            "2502.01113v3_95"
+          ],
+          "ms": 55.99419993814081,
+          "precision": 0.2,
+          "recall": 0.125,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.16958010263680806
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_1",
+            "2502.01113v3_43",
+            "2510.22344v1_77",
+            "2510.22344v1_8"
+          ],
+          "ms": 69.87939996179193,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6843515475204855
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_60",
+            "2302.14017v1_92"
+          ],
+          "ms": 46.60210001748055,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2407.01505v1_26",
+            "2402.05964v2_90",
+            "2611.19800v1_51"
+          ],
+          "ms": 62.52249993849546,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2407.01505v1_26",
+            "2402.05964v2_90",
+            "2611.19800v1_51"
+          ],
+          "ms": 65.28989993967116,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_60",
+            "2302.14017v1_92"
+          ],
+          "ms": 44.555500033311546,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2502.00306v2_57",
+            "2502.00306v2_48",
+            "2502.00306v2_61",
+            "2105.04026v2_223",
+            "1705.03921v1_1"
+          ],
+          "ms": 56.58430000767112,
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2502.00306v2_22",
+            "2302.14017v1_149",
+            "2402.14800v2_1"
+          ],
+          "ms": 64.99970005825162,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_8",
+            "2402.05964v2_6"
+          ],
+          "ms": 55.66179996822029,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2407.10949v2_31",
+            "2407.10949v2_108",
+            "2402.06492v1_51"
+          ],
+          "ms": 57.15130001772195,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 0.5,
+          "ndcg": 0.36005461457723403
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_80",
+            "2402.06492v1_53",
+            "2403.12562v2_31",
+            "2105.04026v2_17",
+            "2502.01113v3_95"
+          ],
+          "ms": 60.74570002965629,
+          "precision": 0.2,
+          "recall": 0.125,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.16958010263680806
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_81",
+            "2402.05964v2_103",
+            "2402.05964v2_25"
+          ],
+          "ms": 75.1787000335753,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.14800v2_17"
+          ],
+          "ms": 56.22259993106127,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "mrr": 1.0,
+          "ndcg": 0.6548086577531307
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_1",
+            "2502.01113v3_43",
+            "2510.22344v1_77",
+            "2510.22344v1_8"
+          ],
+          "ms": 80.24450007360429,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6843515475204855
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_10",
+            "2407.01505v1_42",
+            "2611.19800v1_4",
+            "1711.00146v1_1",
+            "2611.19800v1_3"
+          ],
+          "ms": 51.16989999078214,
+          "precision": 0.4,
+          "recall": 0.15384615384615385,
+          "mrr": 1.0,
+          "ndcg": 0.4703652827859579
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.14800v2_38",
+            "2402.05964v2_5",
+            "2510.22344v1_20"
+          ],
+          "ms": 51.81789991911501,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_5",
+            "2402.05964v2_107"
+          ],
+          "ms": 74.79119999334216,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.5531464700081437
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_84"
+          ],
+          "ms": 61.8300000205636,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2407.01505v1_54",
+            "2611.19800v1_3",
+            "2502.01113v3_96"
+          ],
+          "ms": 60.18999998923391,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "How does retrieval augmented generation work?",
+          "ids": [
+            "2502.01113v3_8",
+            "2510.22344v1_1",
+            "2502.01113v3_43",
+            "2510.22344v1_77",
+            "2510.22344v1_8"
+          ],
+          "ms": 80.5580000160262,
+          "precision": 0.6,
+          "recall": 0.3,
+          "mrr": 1.0,
+          "ndcg": 0.6843515475204855
+        },
+        {
+          "question": "How can LLM inference be optimized?",
+          "ids": [
+            "2402.14800v2_38",
+            "2309.02144v1_4",
+            "2502.00306v2_22",
+            "2302.14017v1_149",
+            "2402.14800v2_1"
+          ],
+          "ms": 78.7317999638617,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6164336326286644
+        },
+        {
+          "question": "What are the limitations of transformer architectures?",
+          "ids": [
+            "2302.14017v1_9",
+            "2611.19800v1_4",
+            "2407.01505v1_54",
+            "2611.19800v1_3",
+            "2502.01113v3_96"
+          ],
+          "ms": 65.700399922207,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.48522855511632257
+        },
+        {
+          "question": "What are the challenges of deploying transformer models?",
+          "ids": [
+            "2302.14017v1_10",
+            "2407.01505v1_42",
+            "2611.19800v1_4",
+            "1711.00146v1_1",
+            "2611.19800v1_3"
+          ],
+          "ms": 55.220199981704354,
+          "precision": 0.4,
+          "recall": 0.15384615384615385,
+          "mrr": 1.0,
+          "ndcg": 0.4703652827859579
+        },
+        {
+          "question": "How does quantization reduce model size?",
+          "ids": [
+            "2302.14017v1_79",
+            "2302.14017v1_80",
+            "2302.14017v1_81",
+            "2402.05964v2_103",
+            "2402.05964v2_25"
+          ],
+          "ms": 79.68409999739379,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        },
+        {
+          "question": "What is knowledge distillation?",
+          "ids": [
+            "2402.05964v2_30",
+            "2402.05964v2_45",
+            "2402.05964v2_38",
+            "2402.05964v2_5",
+            "2402.05964v2_107"
+          ],
+          "ms": 75.71000000461936,
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "mrr": 1.0,
+          "ndcg": 0.5531464700081437
+        },
+        {
+          "question": "How can neural networks be made computationally efficient?",
+          "ids": [
+            "2105.04026v2_80",
+            "2402.06492v1_53",
+            "2403.12562v2_31",
+            "2105.04026v2_17",
+            "2502.01113v3_95"
+          ],
+          "ms": 86.91180008463562,
+          "precision": 0.2,
+          "recall": 0.125,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.16958010263680806
+        },
+        {
+          "question": "What is the difference between structural and nonstructural pruning?",
+          "ids": [
+            "2402.05964v2_87",
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.14800v2_17"
+          ],
+          "ms": 58.309299987740815,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "mrr": 1.0,
+          "ndcg": 0.6548086577531307
+        },
+        {
+          "question": "What problems does RAG attempt to solve?",
+          "ids": [
+            "2502.00306v2_57",
+            "2502.00306v2_48",
+            "2502.00306v2_61",
+            "2105.04026v2_223",
+            "1705.03921v1_1"
+          ],
+          "ms": 58.29509999603033,
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "How can transformers be compressed?",
+          "ids": [
+            "2302.14017v1_89",
+            "2402.05964v2_8",
+            "2402.05964v2_7",
+            "2402.05964v2_87",
+            "2302.14017v1_84"
+          ],
+          "ms": 50.66219996660948,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is the role of attention heads?",
+          "ids": [
+            "2402.05964v2_85",
+            "2407.10949v2_107",
+            "2407.10949v2_31",
+            "2407.10949v2_108",
+            "2402.06492v1_51"
+          ],
+          "ms": 50.03779998514801,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "mrr": 0.5,
+          "ndcg": 0.36005461457723403
+        },
+        {
+          "question": "What are the computational costs of large language models?",
+          "ids": [
+            "2402.05964v2_80",
+            "2309.02144v1_40",
+            "2407.01505v1_26",
+            "2402.05964v2_90",
+            "2611.19800v1_51"
+          ],
+          "ms": 66.50489999447018,
+          "precision": 0.6,
+          "recall": 0.2727272727272727,
+          "mrr": 1.0,
+          "ndcg": 0.6992148198508501
+        },
+        {
+          "question": "How does efficient architecture design improve inference?",
+          "ids": [
+            "2302.14017v1_154",
+            "2402.05964v2_63",
+            "2402.14800v2_38",
+            "2402.05964v2_5",
+            "2510.22344v1_20"
+          ],
+          "ms": 52.140200044959784,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8687949224876582
+        },
+        {
+          "question": "What is Huffman coding used for in model compression?",
+          "ids": [
+            "2402.05964v2_4",
+            "2402.05964v2_92",
+            "2402.05964v2_91",
+            "2402.05964v2_8",
+            "2402.05964v2_6"
+          ],
+          "ms": 73.66869994439185,
+          "precision": 0.6,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What is structural pruning?",
+          "ids": [
+            "2402.05964v2_51",
+            "2402.05964v2_50",
+            "2302.14017v1_89",
+            "2402.05964v2_60",
+            "2302.14017v1_92"
+          ],
+          "ms": 53.66720003075898,
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "mrr": 1.0,
+          "ndcg": 0.8539316501572937
+        }
+      ]
+    }
+  ]
+}

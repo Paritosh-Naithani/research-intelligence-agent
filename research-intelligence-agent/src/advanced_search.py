@@ -16,21 +16,26 @@ class AdvancedRetriever:
         print("Advanced Retriever ready!")
 
 
-    def search(self, query, top_k=5, candidate_k=20):
+    def search(self, query, top_k=5, candidate_k=20, *, rerank_k=15, amp=True):
 
         if not query.strip():
             return []
 
+        if min(top_k, candidate_k, rerank_k) < 1:
+            raise ValueError("Retrieval limits must be positive")
+        # Fetch broadly, then score only the strongest fused candidates.
+        keep = min(candidate_k, max(top_k, rerank_k))
         hybrid_results = self.hybrid_retriever.search(
             query,
-            top_k=candidate_k,
+            top_k=keep,
             candidate_k=candidate_k
         )
 
         final_results = self.reranker.rerank(
             query,
             hybrid_results,
-            top_k=top_k
+            top_k=top_k,
+            amp=amp
         )
 
         return final_results

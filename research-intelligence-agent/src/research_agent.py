@@ -1,3 +1,7 @@
+from advanced_search import AdvancedRetriever
+from neo4j.exceptions import ServiceUnavailable, SessionExpired
+from socket import gaierror
+import os
 import json
 import time
 
@@ -16,17 +20,10 @@ class ResearchAgent:
 
         print("Initializing Research Intelligence Agent...")
 
-        self.graph_retriever = GraphRetriever()
-
-        self.hybrid_retriever = (
-            self.graph_retriever.advanced
-        )
-
-        self.structured_retriever = (
-            StructuredGraphRetriever(
-                self.graph_retriever.graph
-            )
-        )
+        self.hybrid_retriever = AdvancedRetriever()
+        self.graph_retriever = None
+        self.structured_retriever = None
+        print("Neo4j will connect on the first graph request.")
 
         self.router = QueryRouter()
 
@@ -34,6 +31,28 @@ class ResearchAgent:
 
 
     def retrieve(self, question, route):
+        if route not in ("graph", "graphrag"):
+            return self._retrieve(question, route)
+
+        if not all(os.getenv(key) for key in
+                   ("NEO4J_URI", "NEO4J_USERNAME", "NEO4J_PASSWORD")):
+            print("Neo4j configuration missing. Using hybrid retrieval.")
+            return self._retrieve(question, "hybrid")
+
+        try:
+            if self.graph_retriever is None:
+                self.graph_retriever = GraphRetriever(advanced=self.hybrid_retriever)
+                self.structured_retriever = StructuredGraphRetriever(self.graph_retriever.graph)
+            return self._retrieve(question, route)
+        except (ServiceUnavailable, SessionExpired, gaierror) as exc:
+            if self.graph_retriever is not None:
+                self.graph_retriever.close()
+                self.graph_retriever = self.structured_retriever = None
+            print(f"Neo4j unavailable ({type(exc).__name__}). Using hybrid retrieval. "
+                  "The next graph request will retry.")
+            return self._retrieve(question, "hybrid")
+
+    def _retrieve(self, question, route):
 
         graph_records = []
 
@@ -324,8 +343,11 @@ Research answer:
 
 
     def close(self):
-
-        self.graph_retriever.close()
+        try:
+            if self.graph_retriever is not None:
+                self.graph_retriever.close()
+        finally:
+            self.hybrid_retriever.close()
 
 
 def main():

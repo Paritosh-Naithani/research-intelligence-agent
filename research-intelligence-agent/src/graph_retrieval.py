@@ -17,28 +17,21 @@ CHUNKS_PATH = (
 
 class GraphRetriever:
 
-    def __init__(self):
+    def __init__(self, advanced=None):
 
         print("Initializing GraphRetriever...")
 
         self.graph = GraphDB()
 
-        self.graph.verify_connection()
-
-        self.advanced = AdvancedRetriever()
-
-        with open(
-            CHUNKS_PATH,
-            "r",
-            encoding="utf-8"
-        ) as file:
-
-            chunks = json.load(file)
-
-        self.chunk_map = {
-            chunk["chunk_id"]: chunk
-            for chunk in chunks
-        }
+        self._owns_advanced = advanced is None
+        try:
+            self.graph.verify_connection()
+            with open(CHUNKS_PATH, encoding="utf-8") as file:
+                self.chunk_map = {row["chunk_id"]: row for row in json.load(file)}
+            self.advanced = AdvancedRetriever() if advanced is None else advanced
+        except Exception:
+            self.graph.close()
+            raise
 
         print("GraphRetriever ready!")
 
@@ -254,7 +247,8 @@ class GraphRetriever:
 
         try:
 
-            self.advanced.close()
+            if self._owns_advanced:
+                self.advanced.close()
 
         finally:
 

@@ -111,7 +111,8 @@ class ResearchWorkflow:
 
                 "trace": (
                     state.get("trace", [])
-                    + [route + "_retrieval"]
+                    + ([route + "_to_" + result["route"]] if result["route"] != route else [])
+                    + [result["route"] + "_retrieval"]
                 )
             }
 
@@ -452,7 +453,7 @@ def main():
 
     workflow = ResearchWorkflow()
 
-    print("\nResearch Intelligence Agent V3")
+    print("\nResearch Intelligence Agent V4")
 
     print("LangGraph + GraphRAG + MCP")
 
