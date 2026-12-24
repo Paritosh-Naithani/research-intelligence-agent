@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio · Research workspace</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/main.css"><script defer src="/main.js"></script></head>
+<body>
+<div id="shade" hidden></div>
+<aside id="side">
+<div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true"><path d="M3 11 10 8v21l-7 3zm9-5 7-3v21l-7 4zm9 0 12 5v7l-12-5zm0 10 8 3v7l-8-3z"/></svg>Folio</div>
+<button id="new" class="primary"><span data-i="plus"></span>New research<kbd>Ctrl K</kbd></button>
+<nav id="nav"></nav><button hidden id="running"><span data-i="clock"></span>Current search</button>
+<div class="recentHead">Recent <button id="clear" title="Clear recent searches" aria-label="Clear recent searches" data-i="trash"></button></div>
+<div id="recent"></div>
+<div class="bottom"><button id="theme"></button><button id="settings"><span data-i="gear"></span>Preferences</button></div>
+</aside>
+<div id="page">
+<header><button id="toggle" data-i="panel" aria-label="Toggle sidebar"></button><span id="section">Workspace</span><div id="status" role="status">Starting</div></header>
+<main>
+<section id="home">
+<div class="hero"><canvas id="wave" aria-hidden="true"></canvas>
+<div class="intro"><div class="eyebrow"><span data-i="spark"></span>Research intelligence agent</div>
+<h1>Ask your <em>papers.</em></h1><p>Search your collection or explore the latest work on arXiv.</p></div></div>
+<form id="composer">
+<textarea id="question" rows="2" maxlength="1200" placeholder="Ask a research question…" aria-label="Research question"></textarea>
+<div class="actions"><label class="picker"><span id="modeIcon" data-i="spark"></span><span id="modeName">Auto</span><span data-i="down"></span><select id="mode" aria-label="Search mode"></select></label>
+<span class="tip">Enter to send</span><button id="send" class="primary">Ask <span data-i="up"></span></button></div>
+</form>
+<div id="message" role="status"></div>
+<section id="explore"><h2>Try a question</h2><div id="suggestions"></div></section>
+<section id="result" hidden></section>
+</section>
+<section id="list"><div class="line"><h2 id="listTitle"></h2><button id="all">View all <span data-i="right"></span></button></div>
+<div id="tools" hidden><input id="search" type="search" placeholder="Search titles, authors or abstracts" aria-label="Search collection"><select id="sort" aria-label="Sort by"><option value="original">Library order</option><option value="year">Newest first</option><option value="title">Title A–Z</option></select></div>
+<div id="papers"></div></section>
+</main>
+</div>
+<dialog id="dialog"><div class="line"><h2 id="dialogTitle"></h2><button id="close" data-i="x" aria-label="Close"></button></div><div id="content"></div></dialog>
+</body></html>
